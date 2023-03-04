@@ -10,9 +10,10 @@ NOTE : One important note that I would like to make before we continue is that w
 
 ## **1. Making the transition to monolingual dictionaries** 
 
+![how much vocab](https://github.com/DanyRamdas/Dictionary-Corner-/blob/665908fd59e0cea630046d9056cf0322b155d6b8/media/diving%20deep/how%20much%20vocab.gif)
+
 ###  1.1 The “Full plunge” option 
 
-![how much vocab](https://github.com/DanyRamdas/Dictionary-Corner-/blob/665908fd59e0cea630046d9056cf0322b155d6b8/media/diving%20deep/how%20much%20vocab.gif)
 There is something to be said about just instantly diving head first into monolingual dictionaries and completely ditching any bilingual ones. Relying on your own inference, lots and lots of looking things up as well as a healthy dose of confusion. Is it the way I would personally advice people to go? And if so, should you start immediately, or at what level would this option make sense?
 
 This is an option I wouldn’t advice to most people, especially those relatively new to the Japanese language. However, if you are somewhat of a veteran of the language, have already mastered let’s say all N3 grammar and working your way up to N2 grammar, you know thousands upon thousands of Japanese words, and you can feel out the meaning of any random sentence quite well, this method would be perfect for you. That is because you DO NOT need the “training wheels” that I will be discussing in 1.2, you know your way around the Japanese language well enough that this step won’t leave you too confused. Sure, there will probably still be some confusion, and especially some time getting used to dictionary language and the different flow of the language, but these problems will resolve themselves quite quickly. You will probably not need to dive deeper than maybe two or three levels in a definition to get the gist anytime, and there will be relatively few word lookups that you need to make just to make sense of the definitions.
