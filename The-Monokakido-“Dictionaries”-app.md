@@ -138,8 +138,8 @@ The last useful feature on the main page is the search history (we’ll go over 
 
 If you click this little icon here you get a very powerful tool at your finger tips, that is your search history. I personally clear mine at the end of a day, but there are several use-cases that we will discuss where keeping your search history for longer periods of time is incredibly useful (this is mostly the case for all of you doing study with Anki!)
 
-When you look through your search history you can choose to show a “frequency” list. If you have to look up the same word multiple times when encountering it in the wild, this is where you’ll know that. (Don’t mind my basic entries due to writing tutorials today
+When you look through your search history you can choose to show a “frequency” list. If you have to look up the same word multiple times when encountering it in the wild, this is where you’ll know that. (Don’t mind my basic entries due to writing tutorials today  :stuck_out_tongue:
 
-![search freq img ](https://github.com/DanyRamdas/Dictionary-Corner-/blob/e14599e1d543b46e4bffc24ff19467bd23e46ec4/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/search%20freq.png) :stuck_out_tongue:
+![search freq img ](https://github.com/DanyRamdas/Dictionary-Corner-/blob/e14599e1d543b46e4bffc24ff19467bd23e46ec4/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/search%20freq.png)
 
 The useful thing here is that you can figure out words you encounter and *should learn* in a matter of seconds, and you have them sorted in order of relative importance all for you. I personally just use it as a list to brush up on terms at the end of a reading session by looking at the same item across my dictionaries, but if you are an SRS-ing fiend, you can use these perfectly well to know what cards you need to create next.
