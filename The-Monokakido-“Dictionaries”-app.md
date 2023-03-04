@@ -54,7 +54,7 @@ The first thing I’d personally recommend when starting to use the Dictionaries
 
 General settings:
 
-<img src="media/image1.png" style="width:5.42708in;height:5.56598in" alt="image" />
+![image](https://user-images.githubusercontent.com/41296194/222931157-b185e98b-2a34-4088-8395-5a7e08ac94a1.png)
 
 This is how I personally like to have my set-up. I’d recommend you playing around with the font sizes and contrast until you figure something out that works best for you. I do recommend enabling the search clipboard function, quick bookmark and to make sure to Sync your Bookmarks and History via iCloud if you also have an iPad or iPhone (but more on why this is useful later on)
 
