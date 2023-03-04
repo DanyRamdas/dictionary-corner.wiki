@@ -62,7 +62,7 @@ Besides the general settings, once you have multiple dictionaries (which I would
 
 When you click category order you will see something like this :
 
-<img src="media/image2.jpeg" style="width:6.26806in;height:3.10556in" alt="image" />
+![](https://github.com/DanyRamdas/Dictionary-Corner-/blob/df8af43786c6a9f6ec5f8d9eebefdbcabd467d68/media/image2.jpg)
 
 These are the categories in which you will be looking for results. You can order them however you like (and depending on the dictionaries you own you might see other categories than me). But this is how I personally prefer to set them up. I mostly look up meanings of words, which is why I have set Japanese as the main category. Sometimes I’ll want a deeper look at the Kanji, or need to hear the pronunciation (Accent for me is only the NHK accent dictionary), and as a fall back if I can’t make heads nor tails from the definition I can always look it up in an Eng – Jpn dictionary.
 
