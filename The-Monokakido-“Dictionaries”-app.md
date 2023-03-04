@@ -1,3 +1,4 @@
+![Main img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/main.jpeg)
 # The Monokakido “Dictionaries” app
 
 I can’t mention enough how much I have come to love this app over the past period of time. There are a lot of great things to mention about it, but the two things I consider the most important are the sync between my iPhone and my macbook for search history, as well as the cross-search between multiple dictionaries. More on those later, let’s start with a general overview.
@@ -54,7 +55,7 @@ The first thing I’d personally recommend when starting to use the Dictionaries
 
 General settings:
 
-![image](https://user-images.githubusercontent.com/41296194/222931157-b185e98b-2a34-4088-8395-5a7e08ac94a1.png)
+![general settings img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/general%20settings.png)
 
 This is how I personally like to have my set-up. I’d recommend you playing around with the font sizes and contrast until you figure something out that works best for you. I do recommend enabling the search clipboard function, quick bookmark and to make sure to Sync your Bookmarks and History via iCloud if you also have an iPad or iPhone (but more on why this is useful later on)
 
@@ -62,13 +63,13 @@ Besides the general settings, once you have multiple dictionaries (which I would
 
 When you click category order you will see something like this :
 
-![](https://github.com/DanyRamdas/Dictionary-Corner-/blob/df8af43786c6a9f6ec5f8d9eebefdbcabd467d68/media/image2.jpg)
+![category order img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/category%20order.jpg)
 
 These are the categories in which you will be looking for results. You can order them however you like (and depending on the dictionaries you own you might see other categories than me). But this is how I personally prefer to set them up. I mostly look up meanings of words, which is why I have set Japanese as the main category. Sometimes I’ll want a deeper look at the Kanji, or need to hear the pronunciation (Accent for me is only the NHK accent dictionary), and as a fall back if I can’t make heads nor tails from the definition I can always look it up in an Eng – Jpn dictionary.
 
 When you click “edit search order” you’ll get a popup similar to this one :
 
-<img src="media/image3.jpeg" style="width:6.26806in;height:7.22917in" alt="image" />
+![edit search order img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/edit%20search%20order.jpg)
 
 Here you can re-arrange the order in which results will popup within the categories. You simply arrange the order of dictionaries you prefer to consult the most, or which definitions you find to be the most useful in general. You can still consult them all no matter how you arrange these though, so you don’t need to worry too much about the matter. I haven’t changed this one any more ever since I set it up the first time, there would be a few changes that I’d make if I were to change things. (Mostly switching the seventh and eight edition of the 三省堂国語辞典 as the eight edition has slightly better definitions in my opinion).
 
@@ -76,17 +77,17 @@ Here you can re-arrange the order in which results will popup within the categor
 
 Monokakido uses 串刺し検索 or skewered search, which enables querying of multiple corpora by certain categories, such as register type and period. Also known as cross search. While you can search in a specific dictionary by opening it from the “collection page”, like this :
 
-<img src="media/image4.png" style="width:6.26806in;height:4.70486in" alt="image" />
+![main meikyo img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/main%20meikyo.png)
 
 Note : The main search page when opening the “MEIKYO” dictionary.
 
 The best way to unlock the full power of the Monokakido Dictionaries app is by performing a search through all the dictionaries you own. You can simply do this by typing something in the main search page of the app, no need to open a dictionary. The resulting search will look like this :
 
-<img src="media/image5.jpeg" style="width:6.26806in;height:3.91528in" alt="image" />
+![meikyo result img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/meikyo%20result.jpeg)
 
 We’ll be looking a bit closer at the options this search provides. (It’s also important to remember that the order of the dictionaries listed on the left is the result of the “edit search order” that we talked about before. There are several powerful little tools in this search box that might not be all that obvious at first glance. Let’s zoom in :
 
-<img src="media/image6.jpeg" style="width:1.89583in;height:5.19792in" alt="image" />
+![search zoom img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/search%20zoom.jpeg)
 
 A first important thing to notice is the red dots in the middle on the right. This is a quick way to jump between dictionaries, as you can see that there are 45 headwords matching this search result in the Meikyou dictionary, and even 153 results in Daijisen. So, that would be a lot of scrolling if you didn’t get to hop around <img src="media/image7.png" style="width:0.20903in;height:0.20903in" alt=":stuck_out_tongue:" />
 
@@ -94,32 +95,32 @@ The second important thing is when we go a bit higher are the categories. As you
 
 The second powerful option is above that. When I’m searching through my Japanese dictionaries, I can choose out of five options :
 
-<img src="media/image8.png" style="width:6.26806in;height:2.33472in" alt="image" />
+![seach start img ](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/seach%20start.png)
 
 Namely “word”, “idiom”, “example”, “kanji” and “group. Depending on which of these categories I choose I will see different results from those dictionaries. For example the first screen showed all searches through the Japanese dictionaries for “words”. However if I switch over to the “idiom” category, these are the results I get :
 
-<img src="media/image9.jpeg" style="width:1.87361in;height:5.19792in" alt="image" />
+![seach idiom img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/seach%20idiom.jpeg)
 
 Yet other results are gained by switching to other categories. Depending on the dictionary a term you are looking for might not be included under the headwords, but it might show up in one of the other categories, so it can pay of to switch these up.
 
 The next handy feature is where you see “Start” on the upper-left hand side. If you click on this you’ll get a selection of three options :
 
-<img src="media/image10.png" style="width:2.23056in;height:3.66458in" alt="image" />
+![seach start](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/seach%20start.png)
 
 Changing these will indicate the search to either look for the input at the beginning or end of the headwords, or only exact matches. As you can see from the following image, Match will seriously cut down on your results, but will generally be more informative. I do suggest, especially when learning Kanji, to look through the list of words for ideas how they are used in compound words though, it can tell you a lot of useful information ^^
 
 Result with “Match” selected :
 
-<img src="media/image11.jpeg" style="width:1.89583in;height:5.20903in" alt="image" />
+![seach match img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/seach%20match.jpeg)
 
 As you can see, the results have been cut down by a lot <img src="media/image12.png" style="width:0.20903in;height:0.20903in" alt=":smile_cat:" />  
   
 Idom example:  
-<img src="media/image13.png" style="width:5.38264in;height:2.49583in" alt="image" />
+![search idom result](https://github.com/DanyRamdas/Dictionary-Corner-/blob/e14599e1d543b46e4bffc24ff19467bd23e46ec4/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/seach%20idom%20result.png)
 
 The next useful feature is the one you get when you press the little asterisk on the left hand side of the search bar. This is the first one that might not be entirely self explanatory. It’s the “wildcard” option, (though officially pattern search option) but as you can see by pressing it, there are actually 5 options that become available :
 
-<img src="media/image14.png" style="width:5.47778in;height:1.64861in" alt="image" />
+![seach asterisk img ](https://github.com/DanyRamdas/Dictionary-Corner-/blob/e14599e1d543b46e4bffc24ff19467bd23e46ec4/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/seach%20asterisk.png)
 
 \*: Zero or more arbitrary characters between two characters -\>「あ\*ま」finds「あま」,「あいま」,「あめだま」etc.  
 ?: replace with any character, for each ? All possible words with one arbitrary character in that place will be shown. → 「あ?ま」finds「あいま」,「あたま」etc  
