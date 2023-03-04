@@ -130,16 +130,15 @@ The next useful feature is the one you get when you press the little asterisk on
 
 The last useful feature on the main page is the search history (we’ll go over this in a bit more detail later on, because it has quite an awesome use-case!), which will display your last searches. So if you looked something up a bit ago and wanted to remind yourself? Quite nifty! It’s the clock on the right of the search bar :
 
-<img src="media/image15.png" style="width:6.26806in;height:2.18681in" alt="image" />
+![https://github.com/DanyRamdas/Dictionary-Corner-/blob/e14599e1d543b46e4bffc24ff19467bd23e46ec4/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/search%20history.png](https://github.com/DanyRamdas/Dictionary-Corner-/blob/e14599e1d543b46e4bffc24ff19467bd23e46ec4/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/search%20history.png)
 
 ## **The power of your search history** 
 
-<img src="media/image16.png" style="width:1.1875in;height:0.95833in" alt="image" />
+![search history power img](media/The Monokakido “Dictionaries” app/search history power.png)
 
 If you click this little icon here you get a very powerful tool at your finger tips, that is your search history. I personally clear mine at the end of a day, but there are several use-cases that we will discuss where keeping your search history for longer periods of time is incredibly useful (this is mostly the case for all of you doing study with Anki!)
 
-When you look through your search history you can choose to show a “frequency” list. If you have to look up the same word multiple times when encountering it in the wild, this is where you’ll know that. (Don’t mind my basic entries due to writing tutorials today <img src="media/image7.png" style="width:0.20833in;height:0.20833in" alt=":stuck_out_tongue:" />)
-
-<img src="media/image17.png" style="width:6.03125in;height:5.20833in" alt="image" />
+When you look through your search history you can choose to show a “frequency” list. If you have to look up the same word multiple times when encountering it in the wild, this is where you’ll know that. (Don’t mind my basic entries due to writing tutorials today 
+![search freq img ](https://github.com/DanyRamdas/Dictionary-Corner-/blob/e14599e1d543b46e4bffc24ff19467bd23e46ec4/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/search%20freq.png) alt=":stuck_out_tongue:" />)
 
 The useful thing here is that you can figure out words you encounter and *should learn* in a matter of seconds, and you have them sorted in order of relative importance all for you. I personally just use it as a list to brush up on terms at the end of a reading session by looking at the same item across my dictionaries, but if you are an SRS-ing fiend, you can use these perfectly well to know what cards you need to create next.
