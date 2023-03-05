@@ -55,8 +55,8 @@ Daijirin
 ~~… and perhaps Sanseido because it’s like 10\$ on sale?~~ <img src="media/image67.png" style="width:0.20903in;height:0.20903in" alt=":see_no_evil:" />~~  
 ~~
 
-**So I guess, what would be your top pick(s) for slang/idiom/expressions?  
-**  
+**So I guess, what would be your top pick(s) for slang/idiom/expressions?** 
+
 For slang and the like **三省堂国語辞典** has a modernist approach to their dictionaries, so you are most likely to see current terms and the like reflected in there.
 
 As for the best for idioms and the like, I’ll run a more thorough test tomorrow as I need to go cook and then off to work, but I did a quick run through of the first 10 idioms of [this article](https://matadornetwork.com/read/30-awesome-japanese-idioms-start-using-english/), and the results were as follows :
