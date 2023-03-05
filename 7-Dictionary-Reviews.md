@@ -142,6 +142,9 @@ Sure! Those brackets indicate extra information about the word, etymology and th
 
 ![Contemporary Japanese Style](https://github.com/DanyRamdas/Dictionary-Corner-/blob/31133d12811409542c2412faa82d485c64a1ffa4/media/ICON/Contemporary%20Japanese%20Style.png)
 
+Publisher : 三省堂  
+Number of words : 14,500 words 
+
 Sorry for the late response, I’ve been quite busy over the past month with other obligations, and have neglected this thread (and sadly will be neglecting it for a bit longer still) <img src="media/image49.png" style="width:0.20903in;height:0.20903in" alt=":bowing_man:" />
 
 I’ve had a quick peruse of the Youjiyougo over the past few days during short breaks and the like, so I can give you a quick overview of my likes and dislikes with it, though you shouldn’t consider this a thorough review as I haven’t worked my way through it entirely yet.
