@@ -34,27 +34,6 @@ You want to buy more than two :
 
 It’s only after you have already bought more than two dictionaries that I would start to consider Kanji dictionaries, but a thesaurus is a fantastic tool to explore your dictionaries deeper, and I would advice picking one up as soon as you are in the market for a third dictionary. My main recommendation would be 日本語シソーラス 類語検索辞典 as I fall back on that one a bit more, but both picks are quite solid.
 
-# **GrumpyPanda:**  
-  
-I’m not the one you asked, but I have an opinion anyways <img src="media/image67.png" style="width:0.20903in;height:0.20903in" alt=":see_no_evil:" />  
-One thing worth considering is that of those six, you already have access to Daijiten (kotobank), Daijisen (goo) and a version of Daijirin (macos/ios native). So as long as you don’t mind going outside of the app in a pinch, you get more for your money buying the others. (At least I don’t think Meikyou, Shinmeikai and Sansedio have web versions?)
-
-Having used all six of them for a while, personally Daijiten is my least favorite, especially considering how pricy it is.  
-Imo Shinmeikai is the one most worth getting, because of how different its definitions are from the other dictionaries. It being a bit wordy makes it hard for someone new to monolingual dictionaries, but after a while it became my favorite.  
-You’ll probably want at least one with lots of headwords for decent coverage, which I’d get either Daijirin or Daijisen for. I know Daijirin is fairly cheap when its on sale, but you already have a version of that on all apple devices. Not sure about the Daijisen price <img src="media/image69.png" style="width:0.20903in;height:0.20903in" alt=":thinking:" />  
-That leaves Meikyou and Sanseido. Both have fairly few entires, and both feel like simplified versions of other dictionaries at times. (Meikyou for Daijirin/Daijisen and Sanseido for Shinmeikai). Buut they also bring their own benefits. Sanseido has the most concise entries and is also cheap. Meikyou is probably the easiest to get into and is great for looking up grammar.
-
-… a bit hard to narrow it down because I love all 5 in some way <img src="media/image70.png" style="width:0.20903in;height:0.20903in" alt=":rofl:" />  
-I’d probably look at price tags when the back to school sale happens in April and base the final decision on that :3
-
-EDIT:  
-Realized this isn’t much of an answer, so if I *had to* uninstall all but three dictionaries I’d personally pick  
-Shinmeikai  
-Meikyou  
-Daijirin  
-~~… and perhaps Sanseido because it’s like 10\$ on sale?~~ <img src="media/image67.png" style="width:0.20903in;height:0.20903in" alt=":see_no_evil:" />~~  
-~~
-
 # **So I guess, what would be your top pick(s) for slang/idiom/expressions?** 
 
 For slang and the like **三省堂国語辞典** has a modernist approach to their dictionaries, so you are most likely to see current terms and the like reflected in there.
@@ -123,5 +102,23 @@ The Kanken kanji dictionary was the runaway winner with a 90% hitrate, with the 
 
 But as I said, I’ll do some more thorough testing tomorrow, this weekend or next week and tag you for a better answer <img src="media/image23.png" style="width:0.20903in;height:0.20903in" alt=":wink:" />
 
-~~  
+# **GrumpyPanda:**  
+  
+I’m not the one you asked, but I have an opinion anyways <img src="media/image67.png" style="width:0.20903in;height:0.20903in" alt=":see_no_evil:" />  
+One thing worth considering is that of those six, you already have access to Daijiten (kotobank), Daijisen (goo) and a version of Daijirin (macos/ios native). So as long as you don’t mind going outside of the app in a pinch, you get more for your money buying the others. (At least I don’t think Meikyou, Shinmeikai and Sansedio have web versions?)
+
+Having used all six of them for a while, personally Daijiten is my least favorite, especially considering how pricy it is.  
+Imo Shinmeikai is the one most worth getting, because of how different its definitions are from the other dictionaries. It being a bit wordy makes it hard for someone new to monolingual dictionaries, but after a while it became my favorite.  
+You’ll probably want at least one with lots of headwords for decent coverage, which I’d get either Daijirin or Daijisen for. I know Daijirin is fairly cheap when its on sale, but you already have a version of that on all apple devices. Not sure about the Daijisen price <img src="media/image69.png" style="width:0.20903in;height:0.20903in" alt=":thinking:" />  
+That leaves Meikyou and Sanseido. Both have fairly few entires, and both feel like simplified versions of other dictionaries at times. (Meikyou for Daijirin/Daijisen and Sanseido for Shinmeikai). Buut they also bring their own benefits. Sanseido has the most concise entries and is also cheap. Meikyou is probably the easiest to get into and is great for looking up grammar.
+
+… a bit hard to narrow it down because I love all 5 in some way <img src="media/image70.png" style="width:0.20903in;height:0.20903in" alt=":rofl:" />  
+I’d probably look at price tags when the back to school sale happens in April and base the final decision on that :3
+
+EDIT:  
+Realized this isn’t much of an answer, so if I *had to* uninstall all but three dictionaries I’d personally pick  
+Shinmeikai  
+Meikyou  
+Daijirin  
+~~… and perhaps Sanseido because it’s like 10\$ on sale?~~ <img src="media/image67.png" style="width:0.20903in;height:0.20903in" alt=":see_no_evil:" />~~  
 ~~
