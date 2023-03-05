@@ -1,3 +1,5 @@
+![Dictionaries App Icon](https://github.com/DanyRamdas/Dictionary-Corner/blob/c848b591d4b8abc609186a85d9dce5c91aee2a66/media/ICON/Dictionaries.png)
+
 # What is this?
 
 This a collection of information from different places on the world wide web about The Monokakido “Dictionaries” app.   
