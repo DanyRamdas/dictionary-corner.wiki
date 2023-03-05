@@ -34,7 +34,7 @@ You want to buy more than two :
 
 It’s only after you have already bought more than two dictionaries that I would start to consider Kanji dictionaries, but a thesaurus is a fantastic tool to explore your dictionaries deeper, and I would advice picking one up as soon as you are in the market for a third dictionary. My main recommendation would be 日本語シソーラス 類語検索辞典 as I fall back on that one a bit more, but both picks are quite solid.
 
-**GrumpyPanda:**  
+# **GrumpyPanda:**  
   
 I’m not the one you asked, but I have an opinion anyways <img src="media/image67.png" style="width:0.20903in;height:0.20903in" alt=":see_no_evil:" />  
 One thing worth considering is that of those six, you already have access to Daijiten (kotobank), Daijisen (goo) and a version of Daijirin (macos/ios native). So as long as you don’t mind going outside of the app in a pinch, you get more for your money buying the others. (At least I don’t think Meikyou, Shinmeikai and Sansedio have web versions?)
@@ -55,7 +55,7 @@ Daijirin
 ~~… and perhaps Sanseido because it’s like 10\$ on sale?~~ <img src="media/image67.png" style="width:0.20903in;height:0.20903in" alt=":see_no_evil:" />~~  
 ~~
 
-**So I guess, what would be your top pick(s) for slang/idiom/expressions?** 
+# **So I guess, what would be your top pick(s) for slang/idiom/expressions?** 
 
 For slang and the like **三省堂国語辞典** has a modernist approach to their dictionaries, so you are most likely to see current terms and the like reflected in there.
 
