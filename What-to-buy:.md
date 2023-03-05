@@ -102,7 +102,7 @@ The Kanken kanji dictionary was the runaway winner with a 90% hitrate, with the 
 
 But as I said, I’ll do some more thorough testing tomorrow, this weekend or next week and tag you for a better answer <img src="media/image23.png" style="width:0.20903in;height:0.20903in" alt=":wink:" />
 
-# **GrumpyPanda:**  
+# **Advise by GrumpyPanda**  
   
 I’m not the one you asked, but I have an opinion anyways <img src="media/image67.png" style="width:0.20903in;height:0.20903in" alt=":see_no_evil:" />  
 One thing worth considering is that of those six, you already have access to Daijiten (kotobank), Daijisen (goo) and a version of Daijirin (macos/ios native). So as long as you don’t mind going outside of the app in a pinch, you get more for your money buying the others. (At least I don’t think Meikyou, Shinmeikai and Sansedio have web versions?)
