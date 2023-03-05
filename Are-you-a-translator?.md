@@ -14,3 +14,4 @@ Example pic:
 
 
 [翻訳者必携辞書リスト_220129 (Download Link)](https://docs.google.com/spreadsheets/d/1rzxT2j4R-XvMzSttTGZzWLNOAud6nOGc/edit?usp=sharing&ouid=116591935186236294767&rtpof=true&sd=true)
+
