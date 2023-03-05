@@ -1160,7 +1160,7 @@ Anyway, below a list with the results of each term searched, as well as totals a
 </tr>
 <tr class="odd">
 <td>恋とせきとは隠されぬ</td>
-<td><p><img src="media/image50.png" style="width:0.20833in;height:0.20833in" /></p>
+<td><p>
 <table>
 <colgroup>
 <col style="width: 100%" />
