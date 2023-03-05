@@ -1,4 +1,4 @@
-## **Meikyo dictionary**
+## **Meikyo**
 
 A quick look at the symbols used in the Meikyo dictionary
 
