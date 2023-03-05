@@ -1167,7 +1167,7 @@ Anyway, below a list with the results of each term searched, as well as totals a
 </colgroup>
 <thead>
 <tr class="header">
-<th>IS THIS EVEN AN IDIOM?! I ONLY FIND IT ON ENGLISH LANGUAGE LISTS AND IN BILINGUAL DICTIONARIES</th>
+<th> omitted /th>
 </tr>
 </thead>
 <tbody>
