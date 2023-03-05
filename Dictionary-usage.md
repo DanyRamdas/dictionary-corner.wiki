@@ -17,7 +17,7 @@ One might disagree with those assumptions, and maybe they are right, but then th
 
 So I am not a beginner, not super advanced. I do kind of a hybrid of monolingual now since a lot of the more common words just come to me. I think when it comes to your base or foundational level words a monolingual dictionary is only gonna slow you down because the simpler the word, the more complex the explanation is. The same goes for the reverse which is why I think once you get to those N2/N1 vocab you’re better served going monolingual. I don’t do 100% one or the other because sometimes I am just forgetful and need that quick reminder. For newer more nuanced words/phrases nothing beats monolingual if you have the vocab to tackle it.  
   
-[**matskje**](https://community.wanikani.com/u/matskje)  
+## [**matskje**](https://community.wanikani.com/u/matskje)  
   
 GrumpyPanda:
 One might disagree with those assumptions, and maybe they are right, but then the discussion is an entirely different one <img src="media/image68.png" style="width:0.20903in;height:0.20903in" alt=":man_shrugging:" />
