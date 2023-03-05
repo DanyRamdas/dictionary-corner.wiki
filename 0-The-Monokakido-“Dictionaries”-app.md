@@ -1,5 +1,4 @@
 ![Main img](https://github.com/DanyRamdas/Dictionary-Corner-/blob/a07c18e40a86839bf9d116fee768c0b297fb7415/media/The%20Monokakido%20%E2%80%9CDictionaries%E2%80%9D%20app/main.jpeg)
-# The Monokakido “Dictionaries” app
 
 I can’t mention enough how much I have come to love this app over the past period of time. There are a lot of great things to mention about it, but the two things I consider the most important are the sync between my iPhone and my macbook for search history, as well as the cross-search between multiple dictionaries. More on those later, let’s start with a general overview.
 
