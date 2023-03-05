@@ -53,7 +53,9 @@ Dignity column of 行く :
 
 ![Dignity column](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Meikyo/Dignity%20column.png)
   
-+
+
+***
+
 
 I’d love to know more about the ✦ dignity column ✧ haha (I will go look this up now)
 
@@ -69,6 +71,8 @@ It’s entries with a similar meaning that can be used in more formal settings. 
 向かう「出口に向かう」
 
 A Japanese article about the dignity column with some examples and the like : [「品格ある言葉遣い」へ 工夫凝らした明鏡 \| 毎日ことば <u>3</u>](https://web.archive.org/web/20210803184359/https:/mainichi-kotoba.jp/blog-20201223)
+
+***
 
 ### Sanseido
 
@@ -131,6 +135,8 @@ Sure! Those brackets indicate extra information about the word, etymology and th
 
 〔 〕  
 語源・原語・用字法・補足説明など、種々の注記。（ ）とは意味が違います。
+
+***
 
 ### Contemporary Japanese Style
 
