@@ -1167,7 +1167,6 @@ Anyway, below a list with the results of each term searched, as well as totals a
 </colgroup>
 <thead>
 <tr class="header">
-<th> omitted /th>
 </tr>
 </thead>
 <tbody>
