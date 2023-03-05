@@ -1,1 +1,1 @@
-Welcome to the Dictionary-Corner- wiki!
+Welcome to the Dictionary-Corner wiki!
