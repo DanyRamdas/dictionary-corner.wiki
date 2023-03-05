@@ -3,7 +3,7 @@
 
 I can’t mention enough how much I have come to love this app over the past period of time. There are a lot of great things to mention about it, but the two things I consider the most important are the sync between my iPhone and my macbook for search history, as well as the cross-search between multiple dictionaries. More on those later, let’s start with a general overview.
 
-## **What is the monokakido dictionaries app** 
+## **What is the monokakido dictionaries app?** 
 
 The monokakido dictionaries app is (in my opionion) the greatest electronic dictionary in town. The functionality that it offers surpasses any of the other offerings, as it allows you to quickly look through a whole variety of dictionaries at the same time, jump between dictionaries while reading a definition, … It is the big game in town, though I think it’s sadly only available on iOs and macOs. We’ll be taking a quick glance at the functionality of the app, as well as how to get the most of it. A short list of the interesting functions it has :
 
