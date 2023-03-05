@@ -2,7 +2,7 @@ If buying more than one dictionary, say on the Monokakido app (for example), wha
 
 I know you’ve put the Monokakido dictionaries in the order you’d recommend them in the post Making the Monolingual leap, but I wasn’t sure if you’d actually recommend buying the top three, or if some other combination might be better.
 
-****Answer**:  
+**Answer**:  
   
 **While my exact recommendations would vary a bit depending on the person’s level, the amount of dictionaries they are looking to buy and how they want to use it, my general advice would be :
 
