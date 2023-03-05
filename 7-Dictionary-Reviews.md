@@ -1,10 +1,10 @@
 Below are the Dictionary’s Reviews that are in the app Monokakido
 
 ### Meikyo Japanese Dictionary 3rd edition
+明鏡国語辞典 
 
-明鏡国語辞典
+![Meikyo Japanese Dictionary 3rd edition App Icon](https://github.com/DanyRamdas/Dictionary-Corner-/blob/31133d12811409542c2412faa82d485c64a1ffa4/media/ICON/Meikyo%20Japanese%20Dictionary%203rd%20edition.png)
 
-![cover Meikyo](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Meikyo/cover%20Meikyo.jpg)
 
 First edition : 2002  
 Last edition : 2020 (third edition)  
@@ -78,7 +78,7 @@ A Japanese article about the dignity column with some examples and the like : [�
 
 **三省堂国語辞典**
 
-![cover Sanseido](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Sanseido/Sanseido.jpg)
+![Sanseido Japanese Dictionary 8th Edition](https://github.com/DanyRamdas/Dictionary-Corner-/blob/31133d12811409542c2412faa82d485c64a1ffa4/media/ICON/Sanseido%20Japanese%20Dictionary%208th%20Edition.png)
 
 First edition : 1960  
 Latest edition : 2021 (8th edition)  
@@ -139,6 +139,8 @@ Sure! Those brackets indicate extra information about the word, etymology and th
 ***
 
 ### Contemporary Japanese Style
+
+![Contemporary Japanese Style](https://github.com/DanyRamdas/Dictionary-Corner-/blob/31133d12811409542c2412faa82d485c64a1ffa4/media/ICON/Contemporary%20Japanese%20Style.png)
 
 Sorry for the late response, I’ve been quite busy over the past month with other obligations, and have neglected this thread (and sadly will be neglecting it for a bit longer still) <img src="media/image49.png" style="width:0.20903in;height:0.20903in" alt=":bowing_man:" />
 
