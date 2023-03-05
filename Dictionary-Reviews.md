@@ -1,12 +1,10 @@
-<span id="_Toc128837366" class="anchor"></span>**Monokakido**  
-  
-Below are the Dictionary’s Reviews that are in the app
+Below are the Dictionary’s Reviews that are in the app Monokakido
 
 ### Meikyo Japanese Dictionary 3rd edition
 
 明鏡国語辞典
 
-<img src="media/image52.jpeg" style="width:3.90417in;height:5.20903in" alt="image" />
+![cover Meikyo](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Meikyo/cover%20Meikyo.jpg)
 
 First edition : 2002  
 Last edition : 2020 (third edition)  
@@ -33,15 +31,15 @@ Entries aside, what is the other reason I would recommend this one? Though it is
 
 Normal Ruby :
 
-<img src="media/image53.png" style="width:5.53889in;height:5.20903in" alt="image" />
+![normal ruby](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Meikyo/normal%20ruby.png)
 
 Full Ruby :
 
-<img src="media/image54.png" style="width:6.13889in;height:5.20903in" alt="image" />
+![Full Ruby](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Meikyo/Full%20Ruby.png)
 
 How to activate “full ruby” mode? Just click on the three lines for the options and select “Show Full Ruby”
 
-<img src="media/image55.jpeg" style="width:6.26806in;height:0.94722in" alt="image" />
+![show full ruby](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Meikyo/Show%20Full%20Ruby.jpg)
 
 The Meikyo is also quite heavy on the “caution” section regarding wrongful use of words. However, it is noted in several blog posts I’ve read that they are *overly* cautious and will note a certain use of some words as wrong even though it is an accepted use in certain cases. So if you encounter a caution of this sort it is best to keep in mind that you should also look at other sources to confirm this.
 
@@ -49,11 +47,11 @@ The appendix and dignity column also deserve a brief mention. The appendix has s
 
 Seasonal words :
 
-<img src="media/image56.jpeg" style="width:6.26806in;height:4.77083in" alt="image" />
+![Seasonal words](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Meikyo/words.jpg)
 
 Dignity column of 行く :
 
-<img src="media/image57.png" style="width:4.45208in;height:5.2in" alt="image" />  
+![Dignity column](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Meikyo/Dignity%20column.png)
   
 +
 
@@ -76,7 +74,7 @@ A Japanese article about the dignity column with some examples and the like : [�
 
 **三省堂国語辞典**
 
-<img src="media/image58.jpeg" style="width:2.00903in;height:2.73056in" alt="image" />
+![cover Sanseido](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Sanseido/Sanseido.jpg)
 
 First edition : 1960  
 Latest edition : 2021 (8th edition)  
@@ -90,7 +88,7 @@ Besides just new headwords, new meanings of existing words and overlooked meanin
 
 It is also available on the Monokakido “Dictionaries” app, here is an example looking at the headword 『肉』
 
-<img src="media/image59.jpeg" style="width:3.78264in;height:5.20903in" alt="image" />
+![headword](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Sanseido/headword.jpg)
 
 **A comparison between the 7th and 8th edition**
 
@@ -98,7 +96,7 @@ One thing that I enjoy doing is having multiple dictionaries and / or editions o
 
 Let’s just start by looking at the entry for 肉 as we showed it here before, and comparing that to the same entry in the 7th edition :
 
-<img src="media/image60.jpeg" style="width:4.23472in;height:5.20903in" alt="image" />
+![](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Sanseido/looking%20at.jpg)
 
 Instantly, some quite notable differences show up. While the first definition is exactly the same, word for word, we already find a lot of differences in the second definition :
 
@@ -111,13 +109,13 @@ While the main explanation doesn’t have any difference (except for switching t
 
 Another quick benefit can be shown by looking for example at the entry for 漢字 :
 
-[<img src="media/image61.jpeg" style="width:6.26806in;height:3.91111in" alt="image" />](https://global.discourse-cdn.com/wanikanicommunity/original/4X/b/e/5/be5f81c3ac88a2fde58f86cc9c4b3e78ef889f2f.jpeg)
+![](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Sanseido/entry.jpg)
 
 As you can see here, the entry itself is word for word the same, but while the 7th edition notes at the end that Kanji is related to kana, the 8th edition gives a nice link for the entry on which helps provide some more context and help place it correctly.
 
 Just one last example to showcase some useful differences, when we’re looking at 政府 :
 
-[<img src="media/image62.jpeg" style="width:6.26806in;height:3.91111in" alt="image" />](https://global.discourse-cdn.com/wanikanicommunity/original/4X/b/6/7/b675819964d4398b93dd3aecda7702acaf80b6af.jpeg)
+![](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Sanseido/entry%202.jpg)
 
 besides some differences in definitions we also see one of the other useful differences. You can see two stars above the word in the 8th edition, this is to notify us that this is (according to the editors) one of the “most useful words”, so if we see this we know to pay special attention to it to remember it well <img src="media/image12.png" style="width:0.20903in;height:0.20903in" alt=":smile_cat:" />  
   
@@ -125,7 +123,7 @@ besides some differences in definitions we also see one of the other useful diff
   
 Quick question regarding symbols from 三省堂:
 
-<img src="media/image63.png" style="width:2.40903in;height:5.20903in" alt="image" />
+![symbol](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Sanseido/symbols.png)
 
 Any idea why the first definition is enclosed in 〔〕brackets?
 
@@ -144,11 +142,11 @@ But I’ll start out by saying that I wouldn’t really recommend people picking
 
 Now, on to one of the first things that I really like, which you’ll access most easily by going to the appendix and choosing the コラム category, here you’ll find a list of all manner of words with use-cases, cautions, important cultural things to take into consideration with word use and the like. Is the list exhaustive and super long? Probably not, as it has only 53 entries, but it does provide some useful extra information in quite a few cases, I’ll include a few entries to demonstrate, there are other entries that provide some context for sure, but it seems that, unless I’ve missed others, only those here have a short article on context :
 
-<img src="media/image64.jpeg" style="width:6.26806in;height:4.71736in" alt="image" />
+![](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Contemporary%20Japanese%20Style/entry.jpg)
 
-<img src="media/image65.jpeg" style="width:6.26806in;height:4.69931in" alt="image" />
+![](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Contemporary%20Japanese%20Style/entry2.jpg)
 
-<img src="media/image66.jpeg" style="width:6.26806in;height:4.72917in" alt="image" />
+![](https://github.com/DanyRamdas/Dictionary-Corner-/blob/526fdcf28b4fcacbd2e1b5b69b81029c67b3d0e7/media/Reviews/Contemporary%20Japanese%20Style/entry%203.jpg)
 
 As for the rest of the entries, it mostly contains really short entries on people, companies, words and the like, often just the word as is, sometimes providing some extra information. A few entries as example (note : These are all full entries) :
 
