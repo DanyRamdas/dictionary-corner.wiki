@@ -38,7 +38,7 @@ It’s only after you have already bought more than two dictionaries that I woul
 
 For slang and the like **三省堂国語辞典** has a modernist approach to their dictionaries, so you are most likely to see current terms and the like reflected in there.
 
-As for the best for idioms and the like, I’ll run a more thorough test See 7.2 A look at which dictionaries best support idioms expressions
+As for the best for idioms and the like, See Chapter 7.2
 
 # **Advise by GrumpyPanda**  
   
