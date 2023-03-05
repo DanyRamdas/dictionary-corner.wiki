@@ -9,7 +9,7 @@ Below are the Dictionary’s Reviews that are in the app Monokakido
 First edition : 2002  
 Last edition : 2020 (third edition)  
 Publisher : 大修館書店  
-Number of words :  
+Number of words : 73,000 words 
 Number of pages : 1910 pages  
 ISBN-13 : ‎978-4469021226
 
