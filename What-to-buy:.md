@@ -34,7 +34,7 @@ You want to buy more than two :
 
 It’s only after you have already bought more than two dictionaries that I would start to consider Kanji dictionaries, but a thesaurus is a fantastic tool to explore your dictionaries deeper, and I would advice picking one up as soon as you are in the market for a third dictionary. My main recommendation would be 日本語シソーラス 類語検索辞典 as I fall back on that one a bit more, but both picks are quite solid.
 
-# **So I guess, what would be your top pick(s) for slang/idiom/expressions?** 
+# **slang/idiom/expressions?** 
 
 For slang and the like **三省堂国語辞典** has a modernist approach to their dictionaries, so you are most likely to see current terms and the like reflected in there.
 
