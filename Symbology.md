@@ -93,7 +93,7 @@ Symbols and dictionary shorthand can often be quite confusing. It doesn’t help
 
 e.g. Daijisen has the [help page online 2](https://dictionary.goo.ne.jp/help/jn/). Mostly the symbols/abbreviations are in the 記号・約物一覧 subsection, but some (notably the bracketing and numbering systems) are described as part of the other help page articles. Overall though I think the differences from Meikyo’s system are minor.
 
-+
+## **Tip**
 
 Another potentially confusing thing in dictionary entries if you’re not expecting it: historical kana spellings. These are usually given in katakana, sometimes in half-width katakana. For example [Daijisen’s entry for 学校 1](https://dictionary.goo.ne.jp/word/%E5%AD%A6%E6%A0%A1/#jn-42632) has the heading:
 がっ‐こう〔ガクカウ〕【学校】
