@@ -38,69 +38,7 @@ It’s only after you have already bought more than two dictionaries that I woul
 
 For slang and the like **三省堂国語辞典** has a modernist approach to their dictionaries, so you are most likely to see current terms and the like reflected in there.
 
-As for the best for idioms and the like, I’ll run a more thorough test tomorrow as I need to go cook and then off to work, but I did a quick run through of the first 10 idioms of [this article](https://matadornetwork.com/read/30-awesome-japanese-idioms-start-using-english/), and the results were as follows :
-
-Summary
-
-1 :
-
-Kanjikai  
-Shinjigen  
-Kanken
-
-2 :
-
-Kanken (2)
-
-3 :
-
-Kanjikai (2)  
-Shinjigen (2)  
-Kanken (3)
-
-4 :
-
-Kanjikai (3)  
-Shinjigen (3)  
-Kanken (4)
-
-5 :
-
-Kanjikai (4)  
-Shinjigen (4)  
-Kanken (5)
-
-6 :
-
-Meikyo (1)  
-Daijirin (1)  
-Daijisen (1)  
-Daijiten (1)
-
-7 :
-
-Kanjikai (5)  
-Shinjigen (5)  
-Kanken (6)
-
-8 :
-
-Kanken (7)
-
-9 :
-
-Kanjikai (6)  
-Shinjigen (6)  
-Kanken (8)
-
-10 :
-
-Kanjikai (7)  
-Kanken (9)
-
-The Kanken kanji dictionary was the runaway winner with a 90% hitrate, with the Kanjikai and the Shinjigen (both also Kanji dictionaries) the only other worthwhile contenders. So if idioms are your specific like, it might be worthwhile to consider a kanji dictionary (and the Kanken is the most worthwhile in my eyes).
-
-But as I said, I’ll do some more thorough testing tomorrow, this weekend or next week and tag you for a better answer <img src="media/image23.png" style="width:0.20903in;height:0.20903in" alt=":wink:" />
+As for the best for idioms and the like, I’ll run a more thorough test See 7.2 A look at which dictionaries best support idioms expressions
 
 # **Advise by GrumpyPanda**  
   
